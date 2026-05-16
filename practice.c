@@ -1,0 +1,1 @@
+// ts is NOT like c
